@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
 <title id="t">Pranav Dhabale</title>
-<desc id="d">Founder and lead architect of inGraph. Turning unstructured financial documents into knowledge graphs.</desc>
+<desc id="d">Finance and AI. Building a credit score for startups.</desc>
 <style>
   .f{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
   .flow{fill:none;stroke:#00995a;stroke-width:3;stroke-linecap:round;animation:run 6.4s linear infinite}
@@ -18,11 +18,11 @@
 <path class="flow" d="M660 160 L760 92 L880 170 L1030 250 L1100 300" style="--L:520;animation-delay:0s" stroke-dasharray="26 520" stroke-dashoffset="546"/><path class="flow" d="M640 290 L742 236 L880 170 L1000 80 L1150 60" style="--L:570;animation-delay:1.6s" stroke-dasharray="26 570" stroke-dashoffset="596"/><path class="flow" d="M940 40 L1000 80 L1120 160" style="--L:216;animation-delay:3.2s" stroke-dasharray="26 216" stroke-dashoffset="242"/><path class="flow" d="M820 300 L742 236 L880 170" style="--L:254;animation-delay:4.800000000000001s" stroke-dasharray="26 254" stroke-dashoffset="280"/>
 <g class="hub"><circle class="halo" cx="880" cy="170" r="27"/><circle cx="880" cy="170" r="15" fill="#d10500"/></g><circle class="node" style="animation-delay:0.4s" cx="760" cy="92" r="7" fill="#ffffff" stroke="#111114" stroke-width="2"/><circle class="node" style="animation-delay:0.8s" cx="742" cy="236" r="8" fill="#ffffff" stroke="#111114" stroke-width="2"/><circle class="node" style="animation-delay:1.2000000000000002s" cx="1000" cy="80" r="8" fill="#ffffff" stroke="#111114" stroke-width="2"/><circle class="node" style="animation-delay:1.6s" cx="1030" cy="250" r="7" fill="#ffffff" stroke="#111114" stroke-width="2"/><rect x="655" y="155" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="815" y="295" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="935" y="35" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="1114" y="154" width="12" height="12" rx="1.5" fill="#5c5a62"/><rect x="1095" y="295" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="636" y="286" width="8" height="8" rx="1.5" fill="#5c5a62"/><rect x="1146" y="56" width="8" height="8" rx="1.5" fill="#5c5a62"/><rect x="956" y="296" width="8" height="8" rx="1.5" fill="#5c5a62"/>
 <g class="f">
-  <text x="64" y="84" fill="#d10500" font-size="15" font-weight="700" letter-spacing="3.5">FINANCE × KNOWLEDGE GRAPHS</text>
+  <text x="64" y="84" fill="#d10500" font-size="15" font-weight="700" letter-spacing="3.5">FINANCE × AI</text>
   <text x="62" y="152" fill="#111114" font-size="58" font-weight="800" letter-spacing="-1">Pranav Dhabale</text>
-  <text x="64" y="196" fill="#111114" font-size="22" font-weight="600">Founder &amp; Lead Architect, inGraph</text>
-  <text x="64" y="240" fill="#5c5a62" font-size="18">Turning unstructured financial documents</text>
-  <text x="64" y="266" fill="#5c5a62" font-size="18">into living, queryable knowledge graphs.</text>
+  <text x="64" y="196" fill="#111114" font-size="22" font-weight="600">Building a credit score for startups</text>
+  <text x="64" y="240" fill="#5c5a62" font-size="18">Think CIBIL, but for young companies.</text>
+  <text x="64" y="266" fill="#5c5a62" font-size="18">I also make websites for companies.</text>
   <text x="64" y="304" fill="#5c5a62" font-size="14" letter-spacing="1">MUMBAI, INDIA</text>
 </g>
 </svg>
