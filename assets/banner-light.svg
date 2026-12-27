@@ -1,28 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
 <title id="t">Pranav Dhabale</title>
-<desc id="d">Finance and AI. Building a credit score for startups.</desc>
-<style>
-  .f{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
-  .flow{fill:none;stroke:#00995a;stroke-width:3;stroke-linecap:round;animation:run 6.4s linear infinite}
-  @keyframes run{to{stroke-dashoffset:0}}
-  .halo{fill:#d10500;opacity:.18;transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-in-out infinite}
-  @keyframes pulse{50%{transform:scale(1.35);opacity:.05}}
-  .node{animation:blink 4s ease-in-out infinite}
-  @keyframes blink{50%{stroke:#00995a}}
-  @media (prefers-reduced-motion:reduce){.flow,.halo,.node{animation:none}.flow{display:none}}
-</style>
-<rect width="1200" height="340" rx="18" fill="#fbfbfc"/>
-<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.2" fill="#f0f0f3"/></pattern></defs>
-<rect width="1200" height="340" rx="18" fill="url(#g)"/>
-<g stroke="#d9d8de" stroke-width="1.5"><line x1="880" y1="170" x2="760" y2="92"/><line x1="880" y1="170" x2="742" y2="236"/><line x1="880" y1="170" x2="1000" y2="80"/><line x1="880" y1="170" x2="1030" y2="250"/><line x1="760" y1="92" x2="660" y2="160"/><line x1="742" y1="236" x2="660" y2="160"/><line x1="742" y1="236" x2="820" y2="300"/><line x1="760" y1="92" x2="940" y2="40"/><line x1="1000" y1="80" x2="940" y2="40"/><line x1="1000" y1="80" x2="1120" y2="160"/><line x1="1030" y1="250" x2="1120" y2="160"/><line x1="1030" y1="250" x2="1100" y2="300"/><line x1="742" y1="236" x2="640" y2="290"/><line x1="1000" y1="80" x2="1150" y2="60"/><line x1="1030" y1="250" x2="960" y2="300"/><line x1="820" y1="300" x2="960" y2="300"/><line x1="760" y1="92" x2="1000" y2="80"/></g>
-<path class="flow" d="M660 160 L760 92 L880 170 L1030 250 L1100 300" style="--L:520;animation-delay:0s" stroke-dasharray="26 520" stroke-dashoffset="546"/><path class="flow" d="M640 290 L742 236 L880 170 L1000 80 L1150 60" style="--L:570;animation-delay:1.6s" stroke-dasharray="26 570" stroke-dashoffset="596"/><path class="flow" d="M940 40 L1000 80 L1120 160" style="--L:216;animation-delay:3.2s" stroke-dasharray="26 216" stroke-dashoffset="242"/><path class="flow" d="M820 300 L742 236 L880 170" style="--L:254;animation-delay:4.800000000000001s" stroke-dasharray="26 254" stroke-dashoffset="280"/>
-<g class="hub"><circle class="halo" cx="880" cy="170" r="27"/><circle cx="880" cy="170" r="15" fill="#d10500"/></g><circle class="node" style="animation-delay:0.4s" cx="760" cy="92" r="7" fill="#ffffff" stroke="#111114" stroke-width="2"/><circle class="node" style="animation-delay:0.8s" cx="742" cy="236" r="8" fill="#ffffff" stroke="#111114" stroke-width="2"/><circle class="node" style="animation-delay:1.2000000000000002s" cx="1000" cy="80" r="8" fill="#ffffff" stroke="#111114" stroke-width="2"/><circle class="node" style="animation-delay:1.6s" cx="1030" cy="250" r="7" fill="#ffffff" stroke="#111114" stroke-width="2"/><rect x="655" y="155" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="815" y="295" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="935" y="35" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="1114" y="154" width="12" height="12" rx="1.5" fill="#5c5a62"/><rect x="1095" y="295" width="10" height="10" rx="1.5" fill="#5c5a62"/><rect x="636" y="286" width="8" height="8" rx="1.5" fill="#5c5a62"/><rect x="1146" y="56" width="8" height="8" rx="1.5" fill="#5c5a62"/><rect x="956" y="296" width="8" height="8" rx="1.5" fill="#5c5a62"/>
-<g class="f">
-  <text x="64" y="84" fill="#d10500" font-size="15" font-weight="700" letter-spacing="3.5">FINANCE × AI</text>
-  <text x="62" y="152" fill="#111114" font-size="58" font-weight="800" letter-spacing="-1">Pranav Dhabale</text>
-  <text x="64" y="196" fill="#111114" font-size="22" font-weight="600">Building a credit score for startups</text>
-  <text x="64" y="240" fill="#5c5a62" font-size="18">Think CIBIL, but for young companies.</text>
-  <text x="64" y="266" fill="#5c5a62" font-size="18">I also make websites for companies.</text>
-  <text x="64" y="304" fill="#5c5a62" font-size="14" letter-spacing="1">MUMBAI, INDIA</text>
+<desc id="d">I work in finance, and I like knowing where a number came from. Research analyst in Mumbai. Beside the words, a desk at a window with a flowering gulmohar branch, a red lamp and a monitor. A red thread runs from the words to a sheet of paper under the lamp.</desc>
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbfaf5"/><stop offset="1" stop-color="#f1efe6"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc0dc"/><stop offset=".6" stop-color="#cfdfe9"/><stop offset="1" stop-color="#fbfaf5"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24406b"/><stop offset="1" stop-color="#3e6e9e"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc98a" stop-opacity="0.5"/><stop offset="1" stop-color="#ffc98a" stop-opacity="0"/></linearGradient>
+  <clipPath id="card"><rect width="1200" height="360" rx="16"/></clipPath>
+  <clipPath id="panes"><path d="M722 44h82v162h-82zM812 44h82v162h-82z"/></clipPath>
+  <g id="flower"><g fill="#c2362b"><ellipse cy="-6.6" rx="3.9" ry="5.8" transform="rotate(72)"/><ellipse cy="-6.6" rx="3.9" ry="5.8" transform="rotate(144)"/><ellipse cy="-6.6" rx="3.9" ry="5.8" transform="rotate(216)"/><ellipse cy="-6.6" rx="3.9" ry="5.8" transform="rotate(288)"/></g><ellipse cy="-6.6" rx="3.6" ry="5.4" fill="#ffc98a"/><circle r="2.5" fill="#fbfaf5"/></g>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1200" height="360" fill="url(#wall)"/>
+  <!-- the window -->
+  <rect x="712" y="34" width="192" height="182" rx="2" fill="#24406b"/>
+  <g clip-path="url(#panes)">
+    <rect x="722" y="44" width="172" height="162" fill="url(#sky)"/>
+    <path d="M722 188h10v-9h8v6h9v-14h7v11h12v-7h10v10h14v-17h6v12h18v-8h9v11h12v-19h7v14h13v-8h11v10h16v-6h10v24H722z" fill="#b4cbdc"/>
+    <rect x="722" y="188" width="172" height="18" fill="#9fc0dc"/>
+    <g fill="none" stroke="#4b3a36" stroke-linecap="round"><path d="M716 178C736 136 764 98 812 82C842 72 870 72 900 62" stroke-width="7"/><path d="M745 128C742 108 746 92 756 74M800 87C800 74 794 66 788 58M838 75C848 84 856 88 868 94" stroke-width="3.5"/></g>
+    <g fill="none" stroke="#3f7d45" stroke-width="2.2" stroke-linecap="round"><g transform="translate(752 122) rotate(62)"><path d="M0 0Q18 -5 36 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/><path d="M30 -2l3 -7M30 -2l3 7"/><path d="M35 -2l3 -7M35 -2l3 7"/></g><g transform="translate(776 102) rotate(74)"><path d="M0 0Q17 -5 34 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/><path d="M30 -2l3 -7M30 -2l3 7"/></g><g transform="translate(818 82) rotate(66)"><path d="M0 0Q19 -5 38 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/><path d="M30 -2l3 -7M30 -2l3 7"/><path d="M35 -2l3 -7M35 -2l3 7"/></g><g transform="translate(846 78) rotate(84)"><path d="M0 0Q17 -5 34 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/><path d="M30 -2l3 -7M30 -2l3 7"/></g><g transform="translate(872 74) rotate(58)"><path d="M0 0Q17 -5 34 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/><path d="M30 -2l3 -7M30 -2l3 7"/></g><g transform="translate(734 52) rotate(-12)"><path d="M0 0Q15 -5 30 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/></g><g transform="translate(806 56) rotate(-20)"><path d="M0 0Q15 -5 30 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/></g><g transform="translate(856 48) rotate(8)"><path d="M0 0Q15 -5 30 0"/><path d="M5 -2l3 -7M5 -2l3 7"/><path d="M10 -2l3 -7M10 -2l3 7"/><path d="M15 -2l3 -7M15 -2l3 7"/><path d="M20 -2l3 -7M20 -2l3 7"/><path d="M25 -2l3 -7M25 -2l3 7"/></g></g>
+    <g><use href="#flower" transform="translate(728 72) rotate(10) scale(0.95)"/><use href="#flower" transform="translate(750 60) rotate(40) scale(1.1)"/><use href="#flower" transform="translate(741 86) rotate(80) scale(1)"/><use href="#flower" transform="translate(766 80) rotate(15) scale(0.9)"/><use href="#flower" transform="translate(772 57) rotate(60) scale(0.95)"/><use href="#flower" transform="translate(790 68) rotate(30) scale(1.05)"/><use href="#flower" transform="translate(730 100) rotate(55) scale(0.8)"/><use href="#flower" transform="translate(797 88) rotate(5) scale(0.8)"/><use href="#flower" transform="translate(822 60) rotate(20) scale(1)"/><use href="#flower" transform="translate(842 53) rotate(70) scale(0.9)"/><use href="#flower" transform="translate(838 77) rotate(45) scale(1.05)"/><use href="#flower" transform="translate(861 67) rotate(10) scale(0.95)"/><use href="#flower" transform="translate(879 58) rotate(35) scale(0.8)"/><use href="#flower" transform="translate(858 90) rotate(60) scale(0.8)"/><use href="#flower" transform="translate(884 79) rotate(20) scale(0.75)"/><use href="#flower" transform="translate(738 140) rotate(25) scale(0.75)"/><use href="#flower" transform="translate(754 132) rotate(65) scale(0.7)"/></g>
+  </g>
+  <rect x="700" y="214" width="216" height="11" rx="2" fill="#24406b"/>
+  <!-- the desk -->
+  <path d="M728 252H1200V308H680z" fill="#4c6b4f"/>
+  <path d="M694 318h14v42h-14zM694 318H1200v10H694z" fill="#c2362b"/>
+  <rect x="680" y="308" width="520" height="10" fill="#24406b"/>
+  <!-- the monitor -->
+  <path d="M1048 226h18v36h-18z" fill="#24406b"/><path d="M1048 238h18v5h-18z" fill="#c2362b"/>
+  <path d="M1018 260h78l5 10h-88z" fill="#24406b"/>
+  <rect x="962" y="112" width="190" height="118" rx="4" fill="#14233c"/><rect x="967" y="117" width="180" height="108" rx="1" fill="url(#screen)"/>
+  <g transform="translate(16)"><rect x="985" y="130" width="112" height="82" rx="3" fill="#fbfaf5"/><path d="M985 133a3 3 0 0 1 3-3h106a3 3 0 0 1 3 3v7H985z" fill="#c2362b"/>
+    <g stroke="#24406b" stroke-width="3.4" stroke-linecap="round"><path d="M995 153h34M995 167h42M995 181h28M995 195h38" opacity=".45"/><path d="M1066 153h20M1060 167h26M1070 181h16M1062 195h24"/></g>
+    <path d="M1059 172.5h28" stroke="#c2362b" stroke-width="2"/></g>
+  <!-- the keyboard -->
+  <path d="M990 280h126l8 17H984z" fill="#14233c"/><path d="M997 285h112M994.5 291.5h120" stroke="#9fc0dc" stroke-width="2.6" stroke-dasharray="6 3"/>
+  <!-- the lamp and its light -->
+  <path d="M829 162L883 196L872 282H720z" fill="url(#beam)"/>
+  <ellipse cx="796" cy="282" rx="76" ry="21" fill="#ffc98a" opacity="0.45"/>
+  <path d="M770 264h62l-15 34h-66z" fill="#fbfaf5"/>
+  <path d="M777 272h40M773 280h20M770 288h34" stroke="#24406b" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path d="M800 280h16" stroke="#24406b" stroke-width="3" stroke-linecap="round"/><path d="M798 284.5h18" stroke="#c2362b" stroke-width="1.8"/>
+  <g fill="none" stroke="#24406b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M925 270L940 194L880 140"/></g>
+  <circle cx="940" cy="194" r="5" fill="#ffc98a"/>
+  <path d="M902 268h46a4 4 0 0 1 4 4v3h-54v-3a4 4 0 0 1 4-4z" fill="#c2362b"/>
+  <g transform="translate(880 140) rotate(32)"><ellipse cy="45" rx="19" ry="11" fill="#ffc98a"/><path d="M-8-4a3 3 0 0 1 3-3H5a3 3 0 0 1 3 3V8C23 12 32 26 32 46H-32C-32 26-23 12-8 8z" fill="#c2362b"/><path d="M-32 46H32" stroke="#ffc98a" stroke-width="3"/></g>
 </g>
+<!-- the thread from the words to their proof -->
+<path d="M62 243H484" stroke="#c2362b" stroke-width="3" stroke-linecap="round"/>
+<path d="M484 243C540 318 690 330 790 270" fill="none" stroke="#fbfaf5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M484 243C540 318 690 330 790 270" fill="none" stroke="#c2362b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="484" cy="243" r="6" fill="#c2362b"/><circle cx="482.5" cy="241.5" r="1.8" fill="#ffc98a"/>
+<circle cx="792" cy="269" r="4.5" fill="#c2362b"/><circle cx="791" cy="268" r="1.4" fill="#ffc98a"/>
+<g font-family="'Source Serif 4', Georgia, serif">
+  <text x="58" y="126" font-size="74" font-weight="600" textLength="606" lengthAdjust="spacingAndGlyphs" fill="#14233c">Pranav Dhabale</text>
+  <text x="62" y="186" font-size="34" textLength="549" lengthAdjust="spacingAndGlyphs" fill="#24406b">I work in finance, and I like knowing</text>
+  <text x="62" y="231" font-size="34" textLength="422" lengthAdjust="spacingAndGlyphs" fill="#24406b">where a number came from.</text>
+  <text x="62" y="304" font-size="34" textLength="427" lengthAdjust="spacingAndGlyphs" fill="#7f2423">Research analyst in Mumbai</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="358.5" rx="15.25" fill="none" stroke="#24406b" stroke-opacity=".22" stroke-width="1.5"/>
 </svg>

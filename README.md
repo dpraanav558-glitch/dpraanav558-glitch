@@ -1,82 +1,51 @@
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-light.svg" width="100%" alt="Pranav Dhabale. Finance and AI. Building a credit score for startups." />
-  </picture>
+  <a href="https://pranavdhabale.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+      <img src="assets/banner-light.svg" width="100%" alt="Pranav Dhabale, research analyst in Mumbai. I work in finance, and I like knowing where a number came from." />
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pranav-dhabale/"><img src="https://img.shields.io/badge/LinkedIn-pranav--dhabale-0A66C2?style=flat-square&labelColor=1F1F23&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:dpraanav558@gmail.com"><img src="https://img.shields.io/badge/Email-dpraanav558@gmail.com-6E6A73?style=flat-square&labelColor=1F1F23&logo=gmail&logoColor=white" alt="Email" /></a>
+I'm a research analyst at Think Beyond Numbers, an advisory firm in Mumbai. I'm also in the fourth year of a finance degree at Sydenham College.
+
+A wrong figure in a report looks exactly like a right one. So I ask where each number came from, and I hold AI to the same rule: **an answer without a proof doesn't count.**
+
+You can [look around my desk](https://pranavdhabale.vercel.app), [play my games](https://blood-games.pranavdhabale.workers.dev), [read what I wrote](#what-i-write) or find me on [LinkedIn](https://www.linkedin.com/in/pranav-dhabale/).
+
+## What I make
+
+<p>
+  <a href="https://pranavdhabale.vercel.app"><img src="https://pranavdhabale.vercel.app/assets/share.jpg" width="49%" alt="My portfolio: a desk in a dark room with a red lamp, a monitor and a window" /></a>
+  <a href="https://blood-games.pranavdhabale.workers.dev"><img src="https://raw.githubusercontent.com/dpraanav558-glitch/blood-games/main/built/share.png" width="49%" alt="Blood Games: small pictures of all twenty games" /></a>
 </p>
 
-<br />
+**[My portfolio](https://pranavdhabale.vercel.app)** is a desk in 3D, with a computer on it that works. It is written in Rust. No 3D files are loaded: code builds every object, paints it, and works out where the light goes. Choose a fact with a line under it, and you see its proof. The same desk is there [as plain text](https://pranavdhabale.vercel.app/text/), for slow computers.
 
-## About
+**[Blood Games](https://blood-games.pranavdhabale.workers.dev)** is my arcade: 20 small games with 100 levels in each. They are written in Blood, a young programming language. There is a high score list with names, and the server plays every record again before it counts. [The code is here](https://github.com/dpraanav558-glitch/blood-games).
 
-I work in finance, and I build the tools I wish finance had.
+**inGraph** reads company papers and builds a facts sheet where every figure links to the page it came from. AI does the reading, and code checks every figure again. I worked on it from June to December 2026, and it is paused now.
 
-Right now I'm making a **credit score for startups**: think CIBIL, but for young companies. On the side, I design and build **websites for companies**.
+## How I work with AI
 
-I studied at **Sydenham College of Commerce and Economics** and wrote ***Arth Mitraa***, a guide to institutional banking.
+AI is fast, and sometimes wrong. So I set the rules before it starts.
 
-<br />
+1. **Start with the problem.** Who needs this, what has to be right, and what must never go wrong?
+2. **Set the rules.** AI reads, code checks. AI never has the last word on a number.
+3. **Choose the design.** I compare a few ways to do it, and pick one before anything is built.
+4. **Ask for proof.** Where does this come from? Was it tested?
+5. **Test it myself.** I use it as a visitor would, and send it back until it is right.
 
-## What I'm building
+AI coding agents write most of the code. I decide what each project has to do, how it should work, and when it is good enough.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>A credit score for startups</h3>
-      <sub>MAIN WORK · IN PROGRESS</sub>
-      <p>A person has a credit score. A startup has a pitch deck and a promise. I'm building the missing piece: one fair, checked view of how healthy a startup really is.</p>
-      <ul>
-        <li><b>Checked, not just claimed.</b> What a founder says is compared with their own documents.</li>
-        <li><b>Reasons, not just a number.</b> Every result should say why.</li>
-        <li><b>People decide.</b> AI does the reading. A person has the final say.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Websites for companies</h3>
-      <sub>SIDE PROJECT</sub>
-      <p>I design and build websites for companies, from the first sketch to the live site.</p>
-      <ul>
-        <li><b>Plan first.</b> I work out what the site has to do before drawing a page.</li>
-        <li><b>Made to fit.</b> Built around the company, not a template.</li>
-        <li><b>Works on a phone.</b> Every page is checked on small screens too.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+## What I write
 
-<br />
+- **[Arth Mitraa](https://www.flipkart.com/arth-mitraa/p/itm0de98995a3bfe)** is a book: a beginner's guide to banking and finance in India. 181 pages, 2025.
+- **[New Periodic Table Pro](https://www.amazon.in/New-Periodic-Table-Mrunmayee-Vaidya/dp/8198907297)** is a chemistry guide for school students. I wrote it with Mrunmayee Vaidya and Tanvi Kothi in 2025.
+- **[Navigating the Indian Startup Ecosystem](https://knowledge-centre.thinkbeyondnumbers.com/articles/navigating-the-indian-startup-ecosystem-a-guide-to-capital-deployment-and-risk-mitigation-part-1/)** is an article. Part 1 goes through five ways to put money into Indian startups, and how to manage the risk.
+- **[Innovation Blueprint](https://knowledge-centre.thinkbeyondnumbers.com/)** is a report on corporate venture capital in India, from July 2026. On that page it is called *Indian Corporate Venture Capital Arms Report 2026*.
 
-## Stack
+## Away from the desk
 
-Only the less usual tools. The everyday ones are a given.
-
-| Area | Tools |
-| :--- | :--- |
-| **Graph databases** | Kùzu · Apache AGE · Neo4j · openCypher |
-| **Fast local analytics** | DuckDB |
-| **Reading documents** | IBM Docling · pdfplumber · GraphRAG |
-| **AI models** | Claude Haiku and Opus · Gemini Hydrogen · GPT Luna and Terra · Qwen |
-| **Desktop apps** | Rust with Tauri v2 |
-| **Security** | Ed25519 signatures · AES-256-GCM |
-
-> **How I build.** I think in systems first: how the data flows, where it's stored and what has to be trusted. Then I build it hand in hand with AI coding tools.
-
-<br />
-
-## Writing and research
-
-- ***Arth Mitraa***: a handbook on Indian institutional banking, covering operations, corporate credit appraisal and statutory compliance.
-- **Supply Chain Fragility and Holding Company Topologies**: published in *The Sydenhamite*. How debt problems spread between parent companies and their subsidiaries.
-- **Deep Learning for PCG Signal Classification**: neural networks that find unusual patterns in heart-sound recordings.
-
-<br />
-
-<p align="center">
-  <sub>Mumbai, India · <a href="mailto:dpraanav558@gmail.com">dpraanav558@gmail.com</a></sub>
-</p>
+I started with Linux at 15, and I deleted Windows from my laptop three times. I sing. The rest of the time it's games, books, films, series and whatever new tech I can try.
