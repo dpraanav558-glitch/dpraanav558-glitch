@@ -12,7 +12,7 @@ I'm a research analyst at Think Beyond Numbers, an advisory firm in Mumbai. I'm 
 
 A wrong figure in a report looks exactly like a right one. So I ask where each number came from, and I hold AI to the same rule: **an answer without a proof doesn't count.**
 
-You can [look around my desk](https://pranavdhabale.vercel.app), [play my games](https://blood-games.pranavdhabale.workers.dev), [read what I wrote](#what-i-write) or find me on [LinkedIn](https://www.linkedin.com/in/pranav-dhabale/).
+You can [look around my desk](https://pranavdhabale.vercel.app), [play my games](https://blood-games.pranavdhabale.workers.dev), [check my sums](https://github.com/dpraanav558-glitch/blood-finance), [read what I wrote](#what-i-write) or find me on [LinkedIn](https://www.linkedin.com/in/pranav-dhabale/).
 
 ## What I make
 
@@ -24,6 +24,12 @@ You can [look around my desk](https://pranavdhabale.vercel.app), [play my games]
 **[My portfolio](https://pranavdhabale.vercel.app)** is a desk in 3D, with a computer on it that works. It is written in Rust. No 3D files are loaded: code builds every object, paints it, and works out where the light goes. Choose a fact with a line under it, and you see its proof. The same desk is there [as plain text](https://pranavdhabale.vercel.app/text/), for slow computers.
 
 **[Blood Games](https://blood-games.pranavdhabale.workers.dev)** is my arcade: 20 small games with 100 levels in each. They are written in Blood, a young programming language. There is a high score list with names, and the server plays every record again before it counts. [The code is here](https://github.com/dpraanav558-glitch/blood-games).
+
+**[blood-finance](https://github.com/dpraanav558-glitch/blood-finance)** is my finance library, also written in Blood. It works out loans, interest, returns, bonds and leases, and it prints every step, so you can check a result with a calculator. When it isn't certain, it says so. Every claim has [a proof you can run yourself](https://github.com/dpraanav558-glitch/blood-finance/blob/main/proof/README.md).
+
+<p>
+  <a href="https://github.com/dpraanav558-glitch/blood-finance"><img src="https://raw.githubusercontent.com/dpraanav558-glitch/blood-finance/main/docs/banner.svg" width="99%" alt="blood-finance: finance that shows its work. The monthly payment for 10,00,000 at 9% is 87,451.48, with the line that leads to it." /></a>
+</p>
 
 **inGraph** reads company papers and builds a facts sheet where every figure links to the page it came from. AI does the reading, and code checks every figure again. I worked on it from June to December 2026, and it is paused now.
 
